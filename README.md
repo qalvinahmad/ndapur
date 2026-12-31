@@ -6,6 +6,8 @@
 
 > All data is made up and stored on the device.
 
+**[Live demo](https://ndapur-roudhotul-jannah.vercel.app)**
+
 ## Features
 
 - Portions counted from leave, illness and fasting
